@@ -1,0 +1,37 @@
+/* Noon Seller Stats Extension - Content Styles */
+
+#noon-seller-stats-indicator {
+  position: fixed !important;
+  top: 10px !important;
+  right: 10px !important;
+  background: #4CAF50 !important;
+  color: white !important;
+  padding: 8px 12px !important;
+  border-radius: 4px !important;
+  font-size: 12px !important;
+  z-index: 10000 !important;
+  font-family: Arial, sans-serif !important;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2) !important;
+  animation: slideIn 0.5s ease-out !important;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Highlight seller information when hovering over products */
+[data-qa="product-card"]:hover [class*="seller"],
+[data-qa="product-card"]:hover [class*="brand"],
+.productContainer:hover [class*="seller"],
+.productContainer:hover [class*="brand"] {
+  background-color: #fff3cd !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+}
